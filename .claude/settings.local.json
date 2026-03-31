@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(openspec:*)",
+      "Bash(trellis:*)",
+      "Bash(ls:*)",
+      "Bash(git config:*)",
+      "Bash(mvn compile:*)",
+      "Bash(curl:*)",
+      "Bash(python mcp_server.py)",
+      "Bash(claude mcp:*)",
+      "Bash(python ./.trellis/scripts/get_context.py)"
+    ]
+  }
+}

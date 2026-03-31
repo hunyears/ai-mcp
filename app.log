@@ -1,0 +1,10 @@
+2024-03-31 10:00:00 INFO  Application started successfully
+2024-03-31 10:00:05 ERROR Database connection failed: Connection refused
+2024-03-31 10:00:10 WARN  High memory usage detected: 85%
+2024-03-31 10:00:15 INFO  Processing request from 192.168.1.100
+2024-03-31 10:00:20 ERROR File not found: /var/log/app/config.yaml
+2024-03-31 10:00:25 WARN  Slow query detected: SELECT * FROM users
+2024-03-31 10:00:30 INFO  User login successful
+2024-03-31 10:00:35 ERROR Null pointer exception in UserService.process()
+2024-03-31 10:00:40 WARN  Cache miss rate high: 45%
+2024-03-31 10:00:45 INFO  Application shutdown initiated
